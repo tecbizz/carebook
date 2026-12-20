@@ -30,3 +30,5 @@ With no database, the api keeps its data in memory and has a local admin account
 | `scripts/smoke.sh` | The end-to-end check of the running system |
 | `terraform/state` | The platform team's stack for a Terraform state bucket |
 | `.github/workflows/ci.yml` | Runs the unit tests on every pull request |
+
+Prework completed by: Didi
